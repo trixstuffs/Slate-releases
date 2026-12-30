@@ -1,2 +1,0 @@
-# Slate-releases
-Ongoing
